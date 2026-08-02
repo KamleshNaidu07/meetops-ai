@@ -121,4 +121,4 @@ The PRD will be finalized before architecture and implementation begin.
 
 ---
 
-**Last Updated:** August 2026
+**Last Updated:** August 2026.
