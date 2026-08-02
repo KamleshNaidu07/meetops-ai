@@ -49,15 +49,14 @@ This document is intended for:
 | Chapter | Title | Status |
 |----------|-------------------------------|--------|
 | 01 | Executive Summary | ⏳ Planned |
-| 02 | Business Problem & Opportunity | ⏳ Planned |
-| 03 | Market Research | ⏳ Planned |
-| 04 | Competitor Analysis | ⏳ Planned |
-| 05 | Product Vision | ⏳ Planned |
-| 06 | User Personas | ⏳ Planned |
-| 07 | User Journey | ⏳ Planned |
-| 08 | Functional Requirements | ⏳ Planned |
-| 09 | Non-Functional Requirements | ⏳ Planned |
-| 10 | Product Roadmap | ⏳ Planned |
+| 02 | Market Research | ⏳ Planned |
+| 03 | Competitor Analysis | ⏳ Planned |
+| 04 | Product Vision | ⏳ Planned |
+| 05 | User Personas | ⏳ Planned |
+| 06 | User Journey | ⏳ Planned |
+| 07 | Functional Requirements | ⏳ Planned |
+| 08 | Non-Functional Requirements | ⏳ Planned |
+| 09 | Product Roadmap | ⏳ Planned |
 
 ---
 
